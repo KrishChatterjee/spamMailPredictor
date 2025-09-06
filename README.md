@@ -39,7 +39,11 @@ Achieved high accuracy (>95%) with Logistic Regression .
 Successfully identified spam messages with strong precision-recall tradeoff.
 
 📂 Repository Structure
+
 ├── data/                # Dataset (or link to dataset)
+
 ├── notebooks/           # Jupyter notebooks for EDA & model building
+
 ├── requirements.txt     # Project dependencies
+
 ├── README.md            # Project documentation
